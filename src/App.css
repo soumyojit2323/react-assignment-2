@@ -1,0 +1,82 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.main-content {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 66px 0 34px;
+}
+
+.intro {
+  margin: 0 0 34px 3px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #78839a;
+  font-size: 0.7rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e9915b;
+  box-shadow: 0 0 0 4px #f7e8df;
+}
+
+.intro h1 {
+  margin: 14px 0 9px;
+  color: #19253b;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 760;
+  letter-spacing: -0.06em;
+  line-height: 1.08;
+}
+
+.intro h1 span {
+  color: #6075c8;
+}
+
+.intro p {
+  margin: 0;
+  color: #78839a;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.07fr) minmax(320px, 0.93fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.dashboard-primary,
+.dashboard-secondary {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .main-content {
+    width: min(100% - 32px, 560px);
+    padding-top: 44px;
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .main-content {
+    width: calc(100% - 24px);
+  }
+}

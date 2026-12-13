@@ -1,0 +1,145 @@
+.history-card {
+  padding: 22px 22px 15px;
+}
+
+.card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.card-heading h2 {
+  margin: 0;
+  color: #26334c;
+  font-size: 1rem;
+  letter-spacing: -0.025em;
+}
+
+.clear-history {
+  margin-top: 4px;
+  padding: 4px 0 4px 8px;
+  border: 0;
+  color: #7685c5;
+  background: transparent;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 150ms ease;
+}
+
+.clear-history:hover:not(:disabled) {
+  color: #4058ae;
+}
+
+.clear-history:disabled {
+  color: #c1c7d2;
+  cursor: default;
+}
+
+.history-empty {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 18px 0 12px;
+}
+
+.empty-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 9px;
+  border: 1px solid #edf0f6;
+  border-radius: 11px;
+  color: #a4aec0;
+  background: #f8f9fc;
+  font-size: 1.2rem;
+}
+
+.history-empty p {
+  margin: 0 0 5px;
+  color: #758097;
+  font-size: 0.77rem;
+  font-weight: 600;
+}
+
+.history-empty > span:last-child {
+  color: #a3acbb;
+  font-size: 0.69rem;
+}
+
+.history-list {
+  max-height: 274px;
+  overflow: auto;
+  margin: 16px -4px 0 0;
+  padding: 0 5px 0 0;
+  list-style: none;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f2f6;
+}
+
+.history-item:last-child {
+  border-bottom: 0;
+}
+
+.history-symbol {
+  width: 27px;
+  height: 27px;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 9px;
+  color: #5f9a7a;
+  background: #eef7f1;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.history-symbol.is-decrement {
+  color: #c27b61;
+  background: #fbf1ed;
+}
+
+.history-description {
+  display: grid;
+  flex: 1;
+  gap: 3px;
+  min-width: 0;
+}
+
+.history-description strong {
+  overflow: hidden;
+  color: #536078;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.history-description time {
+  color: #a2aabb;
+  font-size: 0.63rem;
+}
+
+.history-value {
+  color: #33415c;
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-footnote {
+  margin: 10px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #eff1f6;
+  color: #a1aaba;
+  font-size: 0.65rem;
+}

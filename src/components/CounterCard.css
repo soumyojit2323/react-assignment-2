@@ -1,0 +1,222 @@
+.panel {
+  overflow: hidden;
+  border: 1px solid rgba(230, 234, 243, 0.9);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: var(--card-shadow);
+}
+
+.counter-card {
+  padding: 26px 28px 18px;
+}
+
+.counter-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.section-kicker {
+  margin: 0 0 6px;
+  color: #929caf;
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.counter-card-heading h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.04rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.counter-badge {
+  padding: 5px 8px;
+  border-radius: 6px;
+  color: #5da880;
+  background: #eef8f1;
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.count-display {
+  margin-top: 14px;
+  color: #273550;
+  font-size: clamp(5.3rem, 11vw, 7rem);
+  font-weight: 700;
+  letter-spacing: -0.09em;
+  line-height: 1.05;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.count-caption {
+  margin: 3px 0 20px;
+  color: #9aa3b3;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.counter-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.count-button {
+  width: 63px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 13px;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.count-button span {
+  margin-top: -3px;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.count-button:hover {
+  transform: translateY(-2px);
+}
+
+.count-button:active {
+  transform: translateY(1px) scale(0.97);
+}
+
+.count-button-minus {
+  color: #6075c8;
+  background: #eef1fb;
+}
+
+.count-button-minus:hover {
+  background: #e4e9fa;
+  box-shadow: 0 6px 15px rgba(96, 117, 200, 0.12);
+}
+
+.count-button-plus {
+  color: #fff;
+  background: #6075c8;
+  box-shadow: 0 6px 14px rgba(96, 117, 200, 0.22);
+}
+
+.count-button-plus:hover {
+  background: #5268bb;
+  box-shadow: 0 8px 18px rgba(96, 117, 200, 0.28);
+}
+
+.counter-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 17px;
+  border-top: 1px solid #eef0f5;
+}
+
+.reset-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 0;
+  border: 0;
+  color: #8791a5;
+  background: transparent;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 150ms ease;
+}
+
+.reset-button:hover {
+  color: #5368bc;
+}
+
+.reset-button span {
+  font-size: 1.1rem;
+}
+
+.negative-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #7e899d;
+  font-size: 0.68rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.negative-toggle input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.toggle-track {
+  position: relative;
+  width: 31px;
+  height: 18px;
+  flex: 0 0 auto;
+  border-radius: 20px;
+  background: #d9deea;
+  transition: background 160ms ease;
+}
+
+.toggle-track::after {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 3px rgba(20, 33, 60, 0.2);
+  content: '';
+  transition: transform 160ms ease;
+}
+
+.negative-toggle input:checked + .toggle-track {
+  background: #6f82cf;
+}
+
+.negative-toggle input:checked + .toggle-track::after {
+  transform: translateX(13px);
+}
+
+.negative-toggle input:focus-visible + .toggle-track {
+  outline: 3px solid rgba(96, 117, 200, 0.35);
+  outline-offset: 3px;
+}
+
+.counter-notice {
+  min-height: 17px;
+  margin: 8px 0 0;
+  color: #bc704c;
+  font-size: 0.68rem;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .counter-card {
+    padding: 22px 18px 14px;
+  }
+
+  .counter-card-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 19px;
+  }
+}
